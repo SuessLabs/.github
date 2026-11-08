@@ -13,8 +13,9 @@ Check out the pinned projects below, and others which we maintain:
 * [Lite.StateMachine](https://github.com/SuessLabs/Lite.StateMachine) - _C# State Machine_ 🚀
 * [Lite.StateMachineC](https://github.com/SuessLabs/Lite.StateMachineC) - _C/C++ State Machine_
 * [Avalonia Visual Studio Extension](https://github.com/SuessLabs/AvaloniaVS-Legacy) - _Free and open-source Avalonia GUI layout designer with advanced intellisense._
-<!--
+* [Zero Programming Language](https://github.com/SuessLabs/ZeroCompiler)
 
+<!--
 **Here are some ideas to get you started:**
 
 🙋‍♀️ A short introduction - what is your organization all about?
