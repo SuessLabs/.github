@@ -4,6 +4,7 @@ Welcome to [Suess Labs, Inc.](https://suesslabs.com) consulting and skunkworks f
 
 Check out the pinned projects below, and others which we maintain:
 
+* [Zero IDE](https://github.com/SuessLabs/Zero.Ide) and [Programming Language](https://github.com/SuessLabs/ZeroCompiler) - _ZASM (Zero Assembly) and Zero (general-purpose, imperative procedural programming language)_
 * [Prism.Avalonia](https://github.com/AvaloniaCommunity/Prism.Avalonia), now hosted at the official, [Prism Library](https://github.com/PrismLibrary/Prism)! 🚀🚀🚀
 * [Linux.Bluetooth](https://github.com/SuessLabs/Linux.Bluetooth) - _#1 C# Bluetooth LE library for Linux_ ⭐⭐⭐
 * [Visual Studio Linux Debugger Extension](https://github.com/SuessLabs/VsLinuxDebug) - _#1 Linux Extension for Visual Studio_ ⭐⭐⭐
@@ -13,7 +14,6 @@ Check out the pinned projects below, and others which we maintain:
 * [Lite.StateMachine](https://github.com/SuessLabs/Lite.StateMachine) - _C# State Machine_ 🚀
 * [Lite.StateMachineC](https://github.com/SuessLabs/Lite.StateMachineC) - _C/C++ State Machine_
 * [Avalonia Visual Studio Extension](https://github.com/SuessLabs/AvaloniaVS-Legacy) - _Free and open-source Avalonia GUI layout designer with advanced intellisense._
-* [Zero Programming Language](https://github.com/SuessLabs/ZeroCompiler) - _ZASM (Zero Assembly) and Zero (general-purpose, imperative procedural programming language)_
 
 <!--
 **Here are some ideas to get you started:**
